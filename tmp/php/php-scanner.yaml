@@ -4,7 +4,7 @@ info:
   name: PHP Scanner
   author: geeknik
   severity: info
- 
+  tags: php,file
 
 file:
   - extensions:
